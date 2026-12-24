@@ -1,0 +1,28 @@
+{
+ "dataVersion": 1,
+ "versionName": "1.0",
+ "maintenance": false,
+ "maintenanceMessage": "كنصلحو شي حاجة دابا، رجع من بعد شوية. شكرًا على صبرك 🙏",
+ "parts": {
+  "core": {
+   "url": "https://www.mediafire.com/file/k6qegc481riumto/core.zip/file",
+   "sha256": "7096c56671883b5b4e357c9f080e93087d81c879e44f1906b3c2cd5dacf5bf45",
+   "sizeBytes": 294806220
+  },
+  "dxt": {
+   "url": "https://www.mediafire.com/file/dex3cmbeokwlkuf/dxt.zip/file",
+   "sha256": "bcda82d1682cb6356fde5310631d5a1655e750393324c61a79aa196885e4eda8",
+   "sizeBytes": 98603208
+  },
+  "etc": {
+   "url": "https://www.mediafire.com/file/3u6872dhyqxsnp2/etc.zip/file",
+   "sha256": "f759d7656f45961befe555dd87581901c78f3eb049106daa7e30cb4d7a5653ce",
+   "sizeBytes": 89370018
+  },
+  "pvr": {
+   "url": "https://www.mediafire.com/file/kl0ncnqkxsxbvf9/pvr.zip/file",
+   "sha256": "00a44cac016160224b05c9f8f69b49e3d640ce84640505ff938bec295035c359",
+   "sizeBytes": 92796689
+  }
+ }
+}
