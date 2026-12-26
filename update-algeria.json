@@ -15,9 +15,9 @@
   "homeUrl": "https://simohayazigaming.blogspot.com",
   "showHomeTab": true,
   "showFavoritesTab": true,
-  "minAppVersionCode": 0,
-  "updateUrl": "",
-  "forceUpdateMessage": "",
+  "minAppVersionCode": 31,
+  "updateUrl": "https://t.me/SIMOHYZGAMING",
+  "forceUpdateMessage": "كاين تحديث جديد للتطبيق v1.8 فيه خانة المودات. حمل التحديث وثبتو باش يكمل التطبيق خدام",
   "downloadEnabled": true,
   "packs": {
     "dxt": {
