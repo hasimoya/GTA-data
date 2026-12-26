@@ -15,9 +15,9 @@
   "homeUrl": "https://simohayazigaming.blogspot.com",
   "showHomeTab": true,
   "showFavoritesTab": true,
-  "minAppVersionCode": 34,
+  "minAppVersionCode": 35,
   "updateUrl": "https://t.me/SIMOHYZGAMING",
-  "forceUpdateMessage": "تجربة إشعار التحديث: كاين تحديث جديد للتطبيق",
+  "forceUpdateMessage": "تجربة إشعار الخلفية: كاين تحديث جديد للتطبيق",
   "downloadEnabled": true,
   "packs": {
     "dxt": {
