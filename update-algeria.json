@@ -1,7 +1,7 @@
 {
   "dataVersion": 4,
   "versionName": "4.0",
-  "maintenance": false,
+  "maintenance": true,
   "maintenanceMessage": "كنصلحو شي حاجة دابا، رجع من بعد شوية. شكرًا على صبرك 🙏",
   "announcementEnabled": false,
   "announcementTitle": "",
@@ -19,21 +19,25 @@
   "updateUrl": "https://t.me/SIMOHYZGAMING",
   "forceUpdateMessage": "تجربة إشعار الخلفية: كاين تحديث جديد للتطبيق",
   "downloadEnabled": true,
+  "passwordVersion": 0,
+  "passwordSalt": "",
+  "passwordHash": "",
+  "passwordIterations": 0,
   "packs": {
     "dxt": {
+      "url": "https://www.mediafire.com/file/i0unih77f6cs45a/dxt.zip/file",
       "sha256": "e726938226d8b501fb091b0bc4ee608ea91b6868eeb532f7f7f9015c191c2e93",
-      "sizeBytes": 410335375,
-      "url": "https://www.mediafire.com/file/i0unih77f6cs45a/dxt.zip/file"
+      "sizeBytes": 410335375
     },
     "etc": {
+      "url": "https://www.mediafire.com/file/ddpzdeh1j52p0uw/etc.zip/file",
       "sha256": "b356531f0824c206842782177c4ea200d87749782c20808988a60e92b4f8f1f5",
-      "sizeBytes": 399712813,
-      "url": "https://www.mediafire.com/file/ddpzdeh1j52p0uw/etc.zip/file"
+      "sizeBytes": 399712813
     },
     "pvr": {
+      "url": "https://www.mediafire.com/file/jxdx30mqv6cmkcp/pvt.zip/file",
       "sha256": "f7d60b16c9a272eb41cb2f041f8567548d4e9a29e9420c0e79563361e7071e9a",
-      "sizeBytes": 399712813,
-      "url": "https://www.mediafire.com/file/jxdx30mqv6cmkcp/pvt.zip/file"
+      "sizeBytes": 399712813
     }
   }
 }
